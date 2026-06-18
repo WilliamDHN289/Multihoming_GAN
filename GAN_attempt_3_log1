@@ -1,0 +1,390 @@
+Start while
+Running loop 1
+Current values: beta = 0.93, mu = 0.5, sigma = 1.0
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 8)
+Pulled simulated outcomes in 3.55 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2100, 24)
+Step 4: Starting GAN training
+2025-10-14 21:27:49.489126: I metal_plugin/src/device/metal_device.cc:1154] Metal device set to: Apple M2
+2025-10-14 21:27:49.489245: I metal_plugin/src/device/metal_device.cc:296] systemMemory: 16.00 GB
+2025-10-14 21:27:49.489256: I metal_plugin/src/device/metal_device.cc:313] maxCacheSize: 5.33 GB
+2025-10-14 21:27:49.489497: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:305] Could not identify NUMA node of platform GPU ID 0, defaulting to 0. Your kernel may not have been built with NUMA support.
+2025-10-14 21:27:49.489509: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:271] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 0 MB memory) -> physical PluggableDevice (device: 0, name: METAL, pci bus id: <undefined>)
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+2025-10-14 21:27:50.112535: I tensorflow/core/grappler/optimizers/custom_graph_optimizer_registry.cc:117] Plugin optimizer for device_type GPU is enabled.
+Epoch 1/5 — Critic loss: 8.5919
+Epoch 2/5 — Critic loss: 1.1705
+Epoch 3/5 — Critic loss: 0.4105
+Epoch 4/5 — Critic loss: -0.0195
+Epoch 5/5 — Critic loss: -0.2981
+Current loss: [0.9934495]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 1
+grad_beta = -12090499858.087868, grad_mu = 6.763141952958512e-06, grad_sigma = 13452522317.060509
+new_beta = -120904997.65087867, new_mu = 0.5000000676314196, new_sigma = 134525224.1706051
+new_beta (random) = 0.9395659966522681, new_mu = 0.5013595159579223, new_sigma = 1.0059281436268814
+Iteration took 34.31 seconds
+Running loop 2
+Current values: beta = 0.9395659966522681, mu = 0.5013595159579223, sigma = 1.0059281436268814
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 8)
+Pulled simulated outcomes in 3.38 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2100, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -0.4444
+Epoch 2/5 — Critic loss: -0.6298
+Epoch 3/5 — Critic loss: -0.7066
+Epoch 4/5 — Critic loss: -0.7093
+Epoch 5/5 — Critic loss: -0.9068
+Current loss: [0.9934495, 1.3262025]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 2
+grad_beta = 27556096666.356377, grad_mu = 3.670462289751681e-06, grad_sigma = 22635218282.976196
+new_beta = 275560967.6031298, new_mu = 0.5013595526625452, new_sigma = 226352183.8356901
+new_beta (random) = 0.942287836078418, new_mu = 0.5089761848337854, new_sigma = 1.0155123055361188
+Iteration took 32.70 seconds
+Running loop 3
+Current values: beta = 0.942287836078418, mu = 0.5089761848337854, sigma = 1.0155123055361188
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 8)
+Pulled simulated outcomes in 3.36 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2100, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -0.9517
+Epoch 2/5 — Critic loss: -1.1879
+Epoch 3/5 — Critic loss: -1.2599
+Epoch 4/5 — Critic loss: -1.6022
+Epoch 5/5 — Critic loss: -1.4801
+Current loss: [0.9934495, 1.3262025, 1.5845394]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 3
+grad_beta = 1969411061.6040378, grad_mu = 2.338123828327237e-06, grad_sigma = 5924965358.234578
+new_beta = 19694111.558328215, new_mu = 0.5089762082150237, new_sigma = 59249654.597858086
+new_beta (random) = 0.9508764118831001, new_mu = 0.5093152759530283, new_sigma = 1.0160686580036604
+Iteration took 33.71 seconds
+Running loop 4
+Current values: beta = 0.9508764118831001, mu = 0.5093152759530283, sigma = 1.0160686580036604
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 11)
+Pulled simulated outcomes in 3.27 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2000, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -1.3303
+Epoch 2/5 — Critic loss: -1.5873
+Epoch 3/5 — Critic loss: -1.6657
+Epoch 4/5 — Critic loss: -2.0478
+Epoch 5/5 — Critic loss: -1.8593
+Current loss: [0.9934495, 1.3262025, 1.5845394, 1.6186477]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 4
+grad_beta = 193747636.24945518, grad_mu = -5.661350536612072e-07, grad_sigma = -2231183295.233234
+new_beta = 1937477.3133709638, new_mu = 0.5093152702916778, new_sigma = -22311831.93626368
+new_beta (random) = 0.95795698703721, new_mu = 0.518799274432149, new_sigma = 1.023072442913906
+Iteration took 33.20 seconds
+Running loop 5
+Current values: beta = 0.95795698703721, mu = 0.518799274432149, sigma = 1.023072442913906
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 11)
+Pulled simulated outcomes in 3.26 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2000, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -1.7090
+Epoch 2/5 — Critic loss: -2.1357
+Epoch 3/5 — Critic loss: -1.8072
+Epoch 4/5 — Critic loss: -1.8089
+Epoch 5/5 — Critic loss: -1.7198
+Current loss: [0.9934495, 1.3262025, 1.5845394, 1.6186477, 1.9576107]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 5
+grad_beta = -333213208.90410966, grad_mu = 1.892610605630682e-06, grad_sigma = -2085674993.9921184
+new_beta = -3332131.1310841097, new_mu = 0.518799293358255, new_sigma = -20856748.91684874
+new_beta (random) = 0.9631189116767619, new_mu = 0.5277163582256427, new_sigma = 1.0274601963736587
+Iteration took 33.21 seconds
+Running loop 6
+Current values: beta = 0.9631189116767619, mu = 0.5277163582256427, sigma = 1.0274601963736587
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 11)
+Pulled simulated outcomes in 3.21 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2000, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -2.0991
+Epoch 2/5 — Critic loss: -2.3178
+Epoch 3/5 — Critic loss: -2.8932
+Epoch 4/5 — Critic loss: -2.5779
+Epoch 5/5 — Critic loss: -2.3899
+Current loss: [0.9934495, 1.3262025, 1.5845394, 1.6186477, 1.9576107, 2.181222]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 6
+grad_beta = -775719062.7945095, grad_mu = -8.689937645779192e-06, grad_sigma = -771070100.0369655
+new_beta = -7757189.664826184, new_mu = 0.5277162713262662, new_sigma = -7710699.972909459
+new_beta (random) = 0.971424478421877, new_mu = 0.5370438156558048, new_sigma = 1.0296754600354783
+Iteration took 32.65 seconds
+Running loop 7
+Current values: beta = 0.971424478421877, mu = 0.5370438156558048, sigma = 1.0296754600354783
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 11)
+Pulled simulated outcomes in 3.19 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2000, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -2.5183
+Epoch 2/5 — Critic loss: -2.2809
+Epoch 3/5 — Critic loss: -2.6523
+Epoch 4/5 — Critic loss: -2.2381
+Epoch 5/5 — Critic loss: -2.0842
+Current loss: [0.9934495, 1.3262025, 1.5845394, 1.6186477, 1.9576107, 2.181222, 2.2705784]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 7
+grad_beta = -274809610.4939568, grad_mu = 3.0134058372568936e-07, grad_sigma = -4395526427.129653
+new_beta = -2748095.1335150898, new_mu = 0.5370438186692107, new_sigma = -43955263.24162107
+new_beta (random) = 0.9752603249575736, new_mu = 0.5407461633100664, new_sigma = 1.0368249684093256
+Iteration took 32.36 seconds
+Running loop 8
+Current values: beta = 0.9752603249575736, mu = 0.5407461633100664, sigma = 1.0368249684093256
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 11)
+Pulled simulated outcomes in 3.22 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2000, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -2.5573
+Epoch 2/5 — Critic loss: -2.1771
+Epoch 3/5 — Critic loss: -2.8040
+Epoch 4/5 — Critic loss: -2.5724
+Epoch 5/5 — Critic loss: -2.4839
+Current loss: [0.9934495, 1.3262025, 1.5845394, 1.6186477, 1.9576107, 2.181222, 2.2705784, 2.3513846]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 8
+grad_beta = -530576205.2153318, grad_mu = -3.344831088484811e-05, grad_sigma = -6857600501.609865
+new_beta = -5305761.076892993, new_mu = 0.5407458288269575, new_sigma = -68576003.97927368
+new_beta (random) = 0.9843699858123628, new_mu = 0.5425969391747836, new_sigma = 1.0394350520129072
+Iteration took 32.79 seconds
+Running loop 9
+Current values: beta = 0.9843699858123628, mu = 0.5425969391747836, sigma = 1.0394350520129072
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 11)
+Pulled simulated outcomes in 3.16 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2000, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -1.7928
+Epoch 2/5 — Critic loss: -2.1748
+Epoch 3/5 — Critic loss: -2.2347
+Epoch 4/5 — Critic loss: -2.1483
+Epoch 5/5 — Critic loss: -2.1098
+Current loss: [0.9934495, 1.3262025, 1.5845394, 1.6186477, 1.9576107, 2.181222, 2.2705784, 2.3513846, 2.0975895]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 9
+grad_beta = -314248030.972406, grad_mu = -3.0071611717242086e-06, grad_sigma = 16268852838.908207
+new_beta = -3142479.3253540746, new_mu = 0.5425969091031718, new_sigma = 162688529.42851713
+new_beta (random) = 0.9873496823104382, new_mu = 0.5481138618373357, new_sigma = 1.0427016718366948
+Iteration took 32.94 seconds
+Running loop 10
+Current values: beta = 0.9873496823104382, mu = 0.5481138618373357, sigma = 1.0427016718366948
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 11)
+Pulled simulated outcomes in 3.21 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2000, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -2.2707
+Epoch 2/5 — Critic loss: -2.3752
+Epoch 3/5 — Critic loss: -2.3062
+Epoch 4/5 — Critic loss: -2.5386
+Epoch 5/5 — Critic loss: -2.2557
+Current loss: [0.9934495, 1.3262025, 1.5845394, 1.6186477, 1.9576107, 2.181222, 2.2705784, 2.3513846, 2.0975895, 2.1673102]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 10
+grad_beta = 83566838.84429678, grad_mu = -2.1821833092034725e-06, grad_sigma = -16662159922.609383
+new_beta = 835669.3757926502, new_mu = 0.5481138400155026, new_sigma = -166621598.18339217
+new_beta (random) = 0.9905802230956863, new_mu = 0.5548367792978905, new_sigma = 1.0476419601647056
+Iteration took 33.41 seconds
+Running loop 11
+Current values: beta = 0.9905802230956863, mu = 0.5548367792978905, sigma = 1.0476419601647056
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 11)
+Pulled simulated outcomes in 3.22 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2000, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -2.1349
+Epoch 2/5 — Critic loss: -1.9630
+Epoch 3/5 — Critic loss: -2.0345
+Epoch 4/5 — Critic loss: -2.4637
+Epoch 5/5 — Critic loss: -2.4960
+Current loss: [0.9934495, 1.3262025, 1.5845394, 1.6186477, 1.9576107, 2.181222, 2.2705784, 2.3513846, 2.0975895, 2.1673102, 2.2275677]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 11
+grad_beta = -7141209.292519152, grad_mu = -1.790834457026444e-06, grad_sigma = -15231578244.89422
+new_beta = -71411.10234496843, new_mu = 0.554836761389546, new_sigma = -152315781.40130025
+new_beta (random) = 0.9934741912479054, new_mu = 0.5599898943381668, new_sigma = 1.0550639164239344
+Iteration took 32.92 seconds
+Running loop 12
+Current values: beta = 0.9934741912479054, mu = 0.5599898943381668, sigma = 1.0550639164239344
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 11)
+Pulled simulated outcomes in 3.22 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2000, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -2.2029
+Epoch 2/5 — Critic loss: -2.4764
+Epoch 3/5 — Critic loss: -2.0432
+Epoch 4/5 — Critic loss: -2.0541
+Epoch 5/5 — Critic loss: -2.3852
+Current loss: [0.9934495, 1.3262025, 1.5845394, 1.6186477, 1.9576107, 2.181222, 2.2705784, 2.3513846, 2.0975895, 2.1673102, 2.2275677, 2.2441392]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 12
+grad_beta = 66215939.261362076, grad_mu = -2.188313666753748e-06, grad_sigma = 4622245644.309036
+new_beta = 662160.386087812, new_mu = 0.5599898724550302, new_sigma = 46222457.49815428
+new_beta (random) = 0.9955166940386175, new_mu = 0.5632700684734064, new_sigma = 1.0611629538410363
+Iteration took 32.69 seconds
+Running loop 13
+Current values: beta = 0.9955166940386175, mu = 0.5632700684734064, sigma = 1.0611629538410363
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 11)
+Pulled simulated outcomes in 3.25 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2000, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -1.9064
+Epoch 2/5 — Critic loss: -2.2940
+Epoch 3/5 — Critic loss: -2.3162
+Epoch 4/5 — Critic loss: -2.4691
+Epoch 5/5 — Critic loss: -1.8883
+Current loss: [0.9934495, 1.3262025, 1.5845394, 1.6186477, 1.9576107, 2.181222, 2.2705784, 2.3513846, 2.0975895, 2.1673102, 2.2275677, 2.2441392, 2.2463307]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 13
+grad_beta = -1821944427.93502, grad_mu = -3.105546455845141e-06, grad_sigma = 5657900767.607451
+new_beta = -18219443.283833504, new_mu = 0.5632700374179419, new_sigma = 56579008.73723747
+new_beta (random) = 1.0012994475078292, new_mu = 0.5652235792677123, new_sigma = 1.0675623347385697
+Iteration took 33.08 seconds
+Running loop 14
+Current values: beta = 1.0012994475078292, mu = 0.5652235792677123, sigma = 1.0675623347385697
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 11)
+Pulled simulated outcomes in 3.26 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2000, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -2.0802
+Epoch 2/5 — Critic loss: -2.4417
+Epoch 3/5 — Critic loss: -1.8558
+Epoch 4/5 — Critic loss: -1.6279
+Epoch 5/5 — Critic loss: -2.1188
+Current loss: [0.9934495, 1.3262025, 1.5845394, 1.6186477, 1.9576107, 2.181222, 2.2705784, 2.3513846, 2.0975895, 2.1673102, 2.2275677, 2.2441392, 2.2463307, 2.1534734]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 14
+grad_beta = 227046033.29469517, grad_mu = 1.460425971541922e-06, grad_sigma = -10523788685.542513
+new_beta = 2270461.3342463993, new_mu = 0.565223593871972, new_sigma = -105237885.7878628
+new_beta (random) = 1.0105175677109266, new_mu = 0.5747795353314353, new_sigma = 1.0714240125224246
+Iteration took 34.20 seconds
+Running loop 15
+Current values: beta = 1.0105175677109266, mu = 0.5747795353314353, sigma = 1.0714240125224246
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 11)
+Pulled simulated outcomes in 3.22 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2000, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -1.6462
+Epoch 2/5 — Critic loss: -1.4367
+Epoch 3/5 — Critic loss: -2.1706
+Epoch 4/5 — Critic loss: -1.5228
+Epoch 5/5 — Critic loss: -1.6452
+Current loss: [0.9934495, 1.3262025, 1.5845394, 1.6186477, 1.9576107, 2.181222, 2.2705784, 2.3513846, 2.0975895, 2.1673102, 2.2275677, 2.2441392, 2.2463307, 2.1534734, 1.9169207]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 15
+grad_beta = 437121131.8686802, grad_mu = 1.5900171176374723e-06, grad_sigma = 6438996832.661076
+new_beta = 4371212.329204369, new_mu = 0.5747795512316065, new_sigma = 64389969.398034774
+new_beta (random) = 1.0117395002280671, new_mu = 0.5776672151378969, new_sigma = 1.0786917770298248
+Iteration took 33.24 seconds
+Running loop 16
+Current values: beta = 1.0117395002280671, mu = 0.5776672151378969, sigma = 1.0786917770298248
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 11)
+Pulled simulated outcomes in 3.20 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2000, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -1.9420
+Epoch 2/5 — Critic loss: -1.6115
+Epoch 3/5 — Critic loss: -2.1961
+Epoch 4/5 — Critic loss: -1.3934
+Epoch 5/5 — Critic loss: -1.6077
+Current loss: [0.9934495, 1.3262025, 1.5845394, 1.6186477, 1.9576107, 2.181222, 2.2705784, 2.3513846, 2.0975895, 2.1673102, 2.2275677, 2.2441392, 2.2463307, 2.1534734, 1.9169207, 1.794349]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 16
+grad_beta = -48971574.421648994, grad_mu = 4.034468437506526e-06, grad_sigma = 14050682799.914534
+new_beta = -489714.73247698974, new_mu = 0.5776672554825812, new_sigma = 140506829.0778371
+new_beta (random) = 1.015896300472335, new_mu = 0.5847609493863729, new_sigma = 1.0851517235966017
+Iteration took 32.87 seconds
+Running loop 17
+Current values: beta = 1.015896300472335, mu = 0.5847609493863729, sigma = 1.0851517235966017
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 11)
+Pulled simulated outcomes in 3.23 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2000, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -1.3243
+Epoch 2/5 — Critic loss: -1.7522
+Epoch 3/5 — Critic loss: -1.2993
+Epoch 4/5 — Critic loss: -1.2737
+Epoch 5/5 — Critic loss: -1.3753
+Current loss: [0.9934495, 1.3262025, 1.5845394, 1.6186477, 1.9576107, 2.181222, 2.2705784, 2.3513846, 2.0975895, 2.1673102, 2.2275677, 2.2441392, 2.2463307, 2.1534734, 1.9169207, 1.794349, 1.5265727]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 17
+grad_beta = -276273996.64591056, grad_mu = 1.958058494548649e-06, grad_sigma = -7481866425.361923
+new_beta = -2762738.9505628054, new_mu = 0.5847609689669578, new_sigma = -74818663.16846752
+new_beta (random) = 1.0172684769519067, new_mu = 0.5874423903857054, new_sigma = 1.089939413224461
+Iteration took 33.01 seconds
+Running loop 18
+Current values: beta = 1.0172684769519067, mu = 0.5874423903857054, sigma = 1.089939413224461
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 11)
+Pulled simulated outcomes in 3.18 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2000, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -1.5288
+Epoch 2/5 — Critic loss: -1.4555
+Epoch 3/5 — Critic loss: -1.8196
+Epoch 4/5 — Critic loss: -1.7775
+Epoch 5/5 — Critic loss: -1.7554
+Current loss: [0.9934495, 1.3262025, 1.5845394, 1.6186477, 1.9576107, 2.181222, 2.2705784, 2.3513846, 2.0975895, 2.1673102, 2.2275677, 2.2441392, 2.2463307, 2.1534734, 1.9169207, 1.794349, 1.5265727, 1.6218133]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 18
+grad_beta = -224003811.4422748, grad_mu = 1.8111348489360808e-06, grad_sigma = 25870963968.80917
+new_beta = -2240037.0971542713, new_mu = 0.587442408497054, new_sigma = 258709640.7780311
+new_beta (random) = 1.0267304477236718, new_mu = 0.5973946879837922, new_sigma = 1.0929346563916855
+Iteration took 32.78 seconds
+Running loop 19
+Current values: beta = 1.0267304477236718, mu = 0.5973946879837922, sigma = 1.0929346563916855
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 11)
+Pulled simulated outcomes in 3.21 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2000, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -1.7662
+Epoch 2/5 — Critic loss: -1.7751
+Epoch 3/5 — Critic loss: -1.3355
+Epoch 4/5 — Critic loss: -1.4210
+Epoch 5/5 — Critic loss: -1.9554
+Current loss: [0.9934495, 1.3262025, 1.5845394, 1.6186477, 1.9576107, 2.181222, 2.2705784, 2.3513846, 2.0975895, 2.1673102, 2.2275677, 2.2441392, 2.2463307, 2.1534734, 1.9169207, 1.794349, 1.5265727, 1.6218133, 1.5815763]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 19
+grad_beta = -1363051688.2298257, grad_mu = 4215625370.488411, grad_sigma = 124142865199.01376
+new_beta = -13630515.85556781, new_mu = 42156254.3022788, new_sigma = 1241428653.0830722
+new_beta (random) = 1.0357084377994479, new_mu = 0.6043130685120288, new_sigma = 1.0999757189893882
+Iteration took 33.27 seconds
+Running loop 20
+Current values: beta = 1.0357084377994479, mu = 0.6043130685120288, sigma = 1.0999757189893882
+Step 1: Nearest neighbor search done
+Step 2: Pull completed, shape: (2100, 11)
+Pulled simulated outcomes in 3.21 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (2000, 24)
+Step 4: Starting GAN training
+Epoch 1/5 — Critic loss: -1.0482
+Epoch 2/5 — Critic loss: -1.2392
+Epoch 3/5 — Critic loss: -1.3691
+Epoch 4/5 — Critic loss: -2.1099
+Epoch 5/5 — Critic loss: -1.5529
+Current loss: [0.9934495, 1.3262025, 1.5845394, 1.6186477, 1.9576107, 2.181222, 2.2705784, 2.3513846, 2.0975895, 2.1673102, 2.2275677, 2.2441392, 2.2463307, 2.1534734, 1.9169207, 1.794349, 1.5265727, 1.6218133, 1.5815763, 1.3229618]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 20
+grad_beta = 204351060.21443397, grad_mu = -1550170300.2513676, grad_sigma = 18212160677.586662
+new_beta = 2043511.6378527777, new_mu = -15501702.398200609, new_sigma = 182121607.87584233
+new_beta (random) = 1.0447650269266435, new_mu = 0.6052219480911888, new_sigma = 1.1055665930992893
+Iteration took 33.19 seconds
+Loop finished

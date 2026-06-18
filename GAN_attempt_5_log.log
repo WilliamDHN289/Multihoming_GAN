@@ -1,0 +1,38 @@
+Start while
+Running loop 1
+Current values: beta = 0.94, mu = 0.75, sigma = 1.0
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_5.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.64 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+2025-10-22 00:21:32.084077: I metal_plugin/src/device/metal_device.cc:1154] Metal device set to: Apple M2
+2025-10-22 00:21:32.084218: I metal_plugin/src/device/metal_device.cc:296] systemMemory: 16.00 GB
+2025-10-22 00:21:32.084229: I metal_plugin/src/device/metal_device.cc:313] maxCacheSize: 5.33 GB
+2025-10-22 00:21:32.084942: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:305] Could not identify NUMA node of platform GPU ID 0, defaulting to 0. Your kernel may not have been built with NUMA support.
+2025-10-22 00:21:32.084960: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:271] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 0 MB memory) -> physical PluggableDevice (device: 0, name: METAL, pci bus id: <undefined>)
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+2025-10-22 00:21:32.490820: I tensorflow/core/grappler/optimizers/custom_graph_optimizer_registry.cc:117] Plugin optimizer for device_type GPU is enabled.
+Epoch 1/5 — Critic loss: 1.5152
+Epoch 2/5 — Critic loss: -0.0001
+Epoch 3/5 — Critic loss: -0.4215
+Epoch 4/5 — Critic loss: -1.0184
+Epoch 5/5 — Critic loss: -0.9848
+Current loss: [1.8079278]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 1
+0.027881332 0.5003225930380579 2.000000000000002 1.0385229884457983
+grad_beta = 6.203576093333347e-07, grad_mu = -1.964134012315508e-07, grad_sigma = 2.951181851161091e-07
+new_beta = 0.9393796423906666, new_mu = 0.7501964134012316, new_sigma = 0.9997048818148839
+Iteration took 36.81 seconds
+Running loop 2
+Current values: beta = 0.9393796423906666, mu = 0.7501964134012316, sigma = 0.9997048818148839
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_5.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.45 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)

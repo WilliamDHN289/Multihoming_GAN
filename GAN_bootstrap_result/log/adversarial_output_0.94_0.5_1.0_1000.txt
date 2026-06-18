@@ -1,0 +1,142 @@
+Initial beta / mu / sigma: 0.94 / 0.5 / 1.0, Learning rate: 1000
+############################################### Start Loop ###############################################
+Current beta / mu / sigma: 0.94 / 0.5 / 1.0 
+Pulled simulated outcomes in 3.44 seconds 
+Loss history: [1.8350394] 
+Saved model and checkpoint for loop 1\nTraining model in 31.22 seconds 
+[1] grad_beta = 5.33581481240228e-07, grad_mu = -2.267469976570739e-06, grad_sigma = -6.775330998124394e-07 
+[2] new_beta = 0.9394664185187597, new_mu = 0.5022674699765708, new_sigma = 1.0006775330998123 
+Total iteration: 36.19 seconds 
+Current beta / mu / sigma: 0.9394664185187597 / 0.5022674699765708 / 1.0006775330998123 
+Pulled simulated outcomes in 3.46 seconds 
+Loss history: [1.8350394, 2.4023676] 
+Saved model and checkpoint for loop 2\nTraining model in 31.52 seconds 
+[1] grad_beta = 5.534229146847393e-07, grad_mu = -1.796557143146689e-06, grad_sigma = -1.2872048323956505e-06 
+[2] new_beta = 0.9389129956040749, new_mu = 0.5040640271197174, new_sigma = 1.001964737932208 
+Total iteration: 36.40 seconds 
+Current beta / mu / sigma: 0.9389129956040749 / 0.5040640271197174 / 1.001964737932208 
+Pulled simulated outcomes in 3.51 seconds 
+Loss history: [1.8350394, 2.4023676, 3.04699] 
+Saved model and checkpoint for loop 3\nTraining model in 31.27 seconds 
+[1] grad_beta = 3.2517607686877873e-07, grad_mu = -7.699346406161471e-07, grad_sigma = -7.253238559386715e-07 
+[2] new_beta = 0.9385878195272062, new_mu = 0.5048339617603336, new_sigma = 1.0026900617881467 
+Total iteration: 36.22 seconds 
+Current beta / mu / sigma: 0.9385878195272062 / 0.5048339617603336 / 1.0026900617881467 
+Pulled simulated outcomes in 3.59 seconds 
+Loss history: [1.8350394, 2.4023676, 3.04699, 3.412132] 
+Saved model and checkpoint for loop 4\nTraining model in 30.61 seconds 
+[1] grad_beta = 3.6405646841760126e-07, grad_mu = -4.6223713583882014e-07, grad_sigma = -2.165379557296796e-07 
+[2] new_beta = 0.9382237630587885, new_mu = 0.5052961988961724, new_sigma = 1.0029065997438764 
+Total iteration: 35.62 seconds 
+Current beta / mu / sigma: 0.9382237630587885 / 0.5052961988961724 / 1.0029065997438764 
+Pulled simulated outcomes in 3.45 seconds 
+Loss history: [1.8350394, 2.4023676, 3.04699, 3.412132, 3.6297874] 
+Saved model and checkpoint for loop 5\nTraining model in 31.13 seconds 
+[1] grad_beta = -1.8196958788589458e-08, grad_mu = -2.4939551731387006e-07, grad_sigma = -2.3048206597400335e-07 
+[2] new_beta = 0.9382419600175771, new_mu = 0.5055455944134862, new_sigma = 1.0031370818098504 
+Total iteration: 35.92 seconds 
+Current beta / mu / sigma: 0.9382419600175771 / 0.5055455944134862 / 1.0031370818098504 
+Pulled simulated outcomes in 3.49 seconds 
+Loss history: [1.8350394, 2.4023676, 3.04699, 3.412132, 3.6297874, 3.6941614] 
+Saved model and checkpoint for loop 6\nTraining model in 31.13 seconds 
+[1] grad_beta = -6.404634454525165e-08, grad_mu = -5.713749445953652e-07, grad_sigma = -4.920727786956138e-07 
+[2] new_beta = 0.9383060063621224, new_mu = 0.5061169693580816, new_sigma = 1.003629154588546 
+Total iteration: 36.06 seconds 
+Current beta / mu / sigma: 0.9383060063621224 / 0.5061169693580816 / 1.003629154588546 
+Pulled simulated outcomes in 3.53 seconds 
+Loss history: [1.8350394, 2.4023676, 3.04699, 3.412132, 3.6297874, 3.6941614, 3.7404413] 
+Saved model and checkpoint for loop 7\nTraining model in 31.37 seconds 
+[1] grad_beta = -8.889591299363957e-08, grad_mu = -4.273150679766478e-07, grad_sigma = -5.340465226695274e-07 
+[2] new_beta = 0.938394902275116, new_mu = 0.5065442844260583, new_sigma = 1.0041632011112156 
+Total iteration: 36.47 seconds 
+Current beta / mu / sigma: 0.938394902275116 / 0.5065442844260583 / 1.0041632011112156 
+Pulled simulated outcomes in 3.55 seconds 
+Loss history: [1.8350394, 2.4023676, 3.04699, 3.412132, 3.6297874, 3.6941614, 3.7404413, 3.655509] 
+Saved model and checkpoint for loop 8\nTraining model in 30.94 seconds 
+[1] grad_beta = -5.082689955201647e-08, grad_mu = 2.410788939355525e-07, grad_sigma = 2.0587727197237732e-07 
+[2] new_beta = 0.9384457291746681, new_mu = 0.5063032055321227, new_sigma = 1.0039573238392432 
+Total iteration: 36.01 seconds 
+Current beta / mu / sigma: 0.9384457291746681 / 0.5063032055321227 / 1.0039573238392432 
+Pulled simulated outcomes in 3.75 seconds 
+Loss history: [1.8350394, 2.4023676, 3.04699, 3.412132, 3.6297874, 3.6941614, 3.7404413, 3.655509, 3.495423] 
+Saved model and checkpoint for loop 9\nTraining model in 32.05 seconds 
+[1] grad_beta = 2.396825709342112e-07, grad_mu = -3.629273897418446e-07, grad_sigma = 5.782674494111265e-07 
+[2] new_beta = 0.9382060466037339, new_mu = 0.5066661329218646, new_sigma = 1.0033790563898322 
+Total iteration: 37.15 seconds 
+Current beta / mu / sigma: 0.9382060466037339 / 0.5066661329218646 / 1.0033790563898322 
+Pulled simulated outcomes in 3.45 seconds 
+Loss history: [1.8350394, 2.4023676, 3.04699, 3.412132, 3.6297874, 3.6941614, 3.7404413, 3.655509, 3.495423, 3.3177066] 
+Saved model and checkpoint for loop 10\nTraining model in 31.52 seconds 
+[1] grad_beta = 6.939437954563389e-07, grad_mu = -1.6327463599199335e-06, grad_sigma = 2.2549438105453698e-07 
+[2] new_beta = 0.9375121028082776, new_mu = 0.5082988792817845, new_sigma = 1.0031535620087777 
+Total iteration: 36.39 seconds 
+Current beta / mu / sigma: 0.9375121028082776 / 0.5082988792817845 / 1.0031535620087777 
+Pulled simulated outcomes in 3.47 seconds 
+Loss history: [1.8350394, 2.4023676, 3.04699, 3.412132, 3.6297874, 3.6941614, 3.7404413, 3.655509, 3.495423, 3.3177066, 3.0770555] 
+Saved model and checkpoint for loop 11\nTraining model in 32.13 seconds 
+[1] grad_beta = 6.170222968873171e-07, grad_mu = -2.595811016444935e-06, grad_sigma = 8.066256050939418e-07 
+[2] new_beta = 0.9368950805113903, new_mu = 0.5108946902982294, new_sigma = 1.0023469364036837 
+Total iteration: 37.12 seconds 
+Current beta / mu / sigma: 0.9368950805113903 / 0.5108946902982294 / 1.0023469364036837 
+Pulled simulated outcomes in 3.49 seconds 
+Loss history: [1.8350394, 2.4023676, 3.04699, 3.412132, 3.6297874, 3.6941614, 3.7404413, 3.655509, 3.495423, 3.3177066, 3.0770555, 2.9022381] 
+Saved model and checkpoint for loop 12\nTraining model in 31.24 seconds 
+[1] grad_beta = 1.7298795333525585e-07, grad_mu = -2.8467124067075886e-06, grad_sigma = 6.703477647848597e-07 
+[2] new_beta = 0.936722092558055, new_mu = 0.5137414027049371, new_sigma = 1.0016765886388987 
+Total iteration: 36.18 seconds 
+Current beta / mu / sigma: 0.936722092558055 / 0.5137414027049371 / 1.0016765886388987 
+Pulled simulated outcomes in 3.56 seconds 
+Loss history: [1.8350394, 2.4023676, 3.04699, 3.412132, 3.6297874, 3.6941614, 3.7404413, 3.655509, 3.495423, 3.3177066, 3.0770555, 2.9022381, 2.656678] 
+Saved model and checkpoint for loop 13\nTraining model in 31.92 seconds 
+[1] grad_beta = 1.4094068337277063e-07, grad_mu = -2.6543151356400063e-06, grad_sigma = -5.499446010501208e-08 
+[2] new_beta = 0.9365811518746823, new_mu = 0.516395717840577, new_sigma = 1.0017315830990037 
+Total iteration: 37.03 seconds 
+Current beta / mu / sigma: 0.9365811518746823 / 0.516395717840577 / 1.0017315830990037 
+Pulled simulated outcomes in 3.69 seconds 
+Loss history: [1.8350394, 2.4023676, 3.04699, 3.412132, 3.6297874, 3.6941614, 3.7404413, 3.655509, 3.495423, 3.3177066, 3.0770555, 2.9022381, 2.656678, 2.4388928] 
+Saved model and checkpoint for loop 14\nTraining model in 33.41 seconds 
+[1] grad_beta = 3.0044331616099277e-07, grad_mu = -2.574240636042402e-06, grad_sigma = -4.88433315782599e-07 
+[2] new_beta = 0.9362807085585213, new_mu = 0.5189699584766194, new_sigma = 1.0022200164147863 
+Total iteration: 38.64 seconds 
+Current beta / mu / sigma: 0.9362807085585213 / 0.5189699584766194 / 1.0022200164147863 
+Pulled simulated outcomes in 3.46 seconds 
+Loss history: [1.8350394, 2.4023676, 3.04699, 3.412132, 3.6297874, 3.6941614, 3.7404413, 3.655509, 3.495423, 3.3177066, 3.0770555, 2.9022381, 2.656678, 2.4388928, 2.4304957] 
+Saved model and checkpoint for loop 15\nTraining model in 31.99 seconds 
+[1] grad_beta = 4.816348484226197e-07, grad_mu = -3.349275377130039e-06, grad_sigma = -2.2656923834175144e-07 
+[2] new_beta = 0.9357990737100986, new_mu = 0.5223192338537495, new_sigma = 1.0024465856531282 
+Total iteration: 36.84 seconds 
+Current beta / mu / sigma: 0.9357990737100986 / 0.5223192338537495 / 1.0024465856531282 
+Pulled simulated outcomes in 3.55 seconds 
+Loss history: [1.8350394, 2.4023676, 3.04699, 3.412132, 3.6297874, 3.6941614, 3.7404413, 3.655509, 3.495423, 3.3177066, 3.0770555, 2.9022381, 2.656678, 2.4388928, 2.4304957, 2.2772346] 
+Saved model and checkpoint for loop 16\nTraining model in 32.21 seconds 
+[1] grad_beta = 7.812857631014952e-07, grad_mu = -3.4715016923586684e-06, grad_sigma = -1.8366123138167856e-07 
+[2] new_beta = 0.9350177879469971, new_mu = 0.5257907355461081, new_sigma = 1.0026302468845099 
+Total iteration: 37.10 seconds 
+Current beta / mu / sigma: 0.9350177879469971 / 0.5257907355461081 / 1.0026302468845099 
+Pulled simulated outcomes in 3.40 seconds 
+Loss history: [1.8350394, 2.4023676, 3.04699, 3.412132, 3.6297874, 3.6941614, 3.7404413, 3.655509, 3.495423, 3.3177066, 3.0770555, 2.9022381, 2.656678, 2.4388928, 2.4304957, 2.2772346, 2.3254457] 
+Saved model and checkpoint for loop 17\nTraining model in 31.86 seconds 
+[1] grad_beta = 7.235603629355784e-07, grad_mu = -4.085906264334829e-06, grad_sigma = -3.6759810585141263e-07 
+[2] new_beta = 0.9342942275840616, new_mu = 0.5298766418104429, new_sigma = 1.0029978449903614 
+Total iteration: 36.71 seconds 
+Current beta / mu / sigma: 0.9342942275840616 / 0.5298766418104429 / 1.0029978449903614 
+Pulled simulated outcomes in 3.51 seconds 
+Loss history: [1.8350394, 2.4023676, 3.04699, 3.412132, 3.6297874, 3.6941614, 3.7404413, 3.655509, 3.495423, 3.3177066, 3.0770555, 2.9022381, 2.656678, 2.4388928, 2.4304957, 2.2772346, 2.3254457, 2.2747393] 
+Saved model and checkpoint for loop 18\nTraining model in 31.89 seconds 
+[1] grad_beta = 1.091867228828152e-06, grad_mu = -5.6818766720513444e-06, grad_sigma = -1.337085913483168e-06 
+[2] new_beta = 0.9332023603552334, new_mu = 0.5355585184824943, new_sigma = 1.0043349309038445 
+Total iteration: 36.77 seconds 
+Current beta / mu / sigma: 0.9332023603552334 / 0.5355585184824943 / 1.0043349309038445 
+Pulled simulated outcomes in 3.61 seconds 
+Loss history: [1.8350394, 2.4023676, 3.04699, 3.412132, 3.6297874, 3.6941614, 3.7404413, 3.655509, 3.495423, 3.3177066, 3.0770555, 2.9022381, 2.656678, 2.4388928, 2.4304957, 2.2772346, 2.3254457, 2.2747393, 2.34201] 
+Saved model and checkpoint for loop 19\nTraining model in 32.42 seconds 
+[1] grad_beta = 9.217465269792349e-07, grad_mu = -6.899401266225374e-06, grad_sigma = -1.5646326751875554e-06 
+[2] new_beta = 0.9322806138282542, new_mu = 0.5424579197487196, new_sigma = 1.005899563579032 
+Total iteration: 37.39 seconds 
+Current beta / mu / sigma: 0.9322806138282542 / 0.5424579197487196 / 1.005899563579032 
+Pulled simulated outcomes in 3.58 seconds 
+Loss history: [1.8350394, 2.4023676, 3.04699, 3.412132, 3.6297874, 3.6941614, 3.7404413, 3.655509, 3.495423, 3.3177066, 3.0770555, 2.9022381, 2.656678, 2.4388928, 2.4304957, 2.2772346, 2.3254457, 2.2747393, 2.34201, 2.4637022] 
+Saved model and checkpoint for loop 20\nTraining model in 31.04 seconds 
+[1] grad_beta = 3.703833628198948e-07, grad_mu = -5.942279119721993e-06, grad_sigma = -1.998796522318164e-06 
+[2] new_beta = 0.9319102304654343, new_mu = 0.5484001988684416, new_sigma = 1.0078983601013503 
+Total iteration: 36.19 seconds 

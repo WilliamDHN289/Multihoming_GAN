@@ -1,0 +1,469 @@
+Start while
+Running loop 1
+Current values: beta = 0.94, mu = 0.5, sigma = 1.0
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.41 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+2025-10-20 16:02:25.286771: I metal_plugin/src/device/metal_device.cc:1154] Metal device set to: Apple M2
+2025-10-20 16:02:25.286798: I metal_plugin/src/device/metal_device.cc:296] systemMemory: 16.00 GB
+2025-10-20 16:02:25.286807: I metal_plugin/src/device/metal_device.cc:313] maxCacheSize: 5.33 GB
+2025-10-20 16:02:25.286824: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:305] Could not identify NUMA node of platform GPU ID 0, defaulting to 0. Your kernel may not have been built with NUMA support.
+2025-10-20 16:02:25.286835: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:271] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 0 MB memory) -> physical PluggableDevice (device: 0, name: METAL, pci bus id: <undefined>)
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+2025-10-20 16:02:25.636939: I tensorflow/core/grappler/optimizers/custom_graph_optimizer_registry.cc:117] Plugin optimizer for device_type GPU is enabled.
+Epoch 1/5 — Critic loss: 1.0252
+Epoch 2/5 — Critic loss: 0.0414
+Epoch 3/5 — Critic loss: -0.7928
+Epoch 4/5 — Critic loss: -1.0899
+Epoch 5/5 — Critic loss: -1.2062
+Current loss: [1.7670852]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 1
+0.026661912 0.6295217743904872 1.1794871794871826 0.6640726394242682
+grad_beta = 6.239214919323722e-07, grad_mu = 2.879569586060218e-06, grad_sigma = 9.608040883879347e-07
+new_beta = 0.9393760785080676, new_mu = 0.4971204304139398, new_sigma = 0.999039195911612
+Iteration took 35.82 seconds
+Running loop 2
+Current values: beta = 0.9393760785080676, mu = 0.4971204304139398, sigma = 0.999039195911612
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.40 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 1.9976
+Epoch 2/5 — Critic loss: -0.1909
+Epoch 3/5 — Critic loss: -0.4135
+Epoch 4/5 — Critic loss: -0.5770
+Epoch 5/5 — Critic loss: -1.0955
+Current loss: [1.7670852, 1.8715491]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 2
+0.034503132 0.631702524348392 1.2239999775041015 0.6949016262787376
+grad_beta = 8.057934441136877e-07, grad_mu = 8.661909571844036e-07, grad_sigma = 7.264672693043448e-07
+new_beta = 0.9385702850639539, new_mu = 0.4962542394567554, new_sigma = 0.9983127286423077
+Iteration took 35.86 seconds
+Running loop 3
+Current values: beta = 0.9385702850639539, mu = 0.4962542394567554, sigma = 0.9983127286423077
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.65 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 0.4834
+Epoch 2/5 — Critic loss: 0.1375
+Epoch 3/5 — Critic loss: -0.3232
+Epoch 4/5 — Critic loss: -0.7305
+Epoch 5/5 — Critic loss: -1.3038
+Current loss: [1.7670852, 1.8715491, 1.805212]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 3
+0.025964236 0.6326878085677281 1.2670059938073832 0.7196249346123793
+grad_beta = 5.11844118777876e-07, grad_mu = 2.4758366373013768e-06, grad_sigma = 1.7422449784285499e-06
+new_beta = 0.938058440945176, new_mu = 0.493778402819454, new_sigma = 0.9965704836638791
+Iteration took 35.65 seconds
+Running loop 4
+Current values: beta = 0.938058440945176, mu = 0.493778402819454, sigma = 0.9965704836638791
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.63 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 1.3132
+Epoch 2/5 — Critic loss: -0.0426
+Epoch 3/5 — Critic loss: -0.6637
+Epoch 4/5 — Critic loss: -1.0546
+Epoch 5/5 — Critic loss: -1.2415
+Current loss: [1.7670852, 1.8715491, 1.805212, 1.8169396]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 4
+0.025047949 0.635256816434209 1.3796974300797449 0.7696621047837857
+grad_beta = 5.700566592217062e-07, grad_mu = 2.7953273977732592e-06, grad_sigma = 1.4701951560823855e-06
+new_beta = 0.9374883842859543, new_mu = 0.49098307542168074, new_sigma = 0.9951002885077967
+Iteration took 36.25 seconds
+Running loop 5
+Current values: beta = 0.9374883842859543, mu = 0.49098307542168074, sigma = 0.9951002885077967
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.63 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 1.5830
+Epoch 2/5 — Critic loss: -0.2459
+Epoch 3/5 — Critic loss: -0.4555
+Epoch 4/5 — Critic loss: -0.7166
+Epoch 5/5 — Critic loss: -1.3004
+Current loss: [1.7670852, 1.8715491, 1.805212, 1.8169396, 1.8880188]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 5
+0.028698 0.6377811964577634 1.5724915673664432 0.7995701122150339
+grad_beta = 4.586256636250325e-07, grad_mu = 4.118096562510399e-06, grad_sigma = 1.979924608084608e-06
+new_beta = 0.9370297586223293, new_mu = 0.48686497885917035, new_sigma = 0.9931203638997121
+Iteration took 35.90 seconds
+Running loop 6
+Current values: beta = 0.9370297586223293, mu = 0.48686497885917035, sigma = 0.9931203638997121
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.72 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 0.6118
+Epoch 2/5 — Critic loss: -0.7125
+Epoch 3/5 — Critic loss: -0.9139
+Epoch 4/5 — Critic loss: -1.1361
+Epoch 5/5 — Critic loss: -1.0807
+Current loss: [1.7670852, 1.8715491, 1.805212, 1.8169396, 1.8880188, 1.8712281]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 6
+0.029718483 0.6413468432493775 1.6695090135913293 0.8462654220337208
+grad_beta = 8.351116423764535e-07, grad_mu = 3.87762698349574e-06, grad_sigma = 1.963855981478302e-06
+new_beta = 0.9361946469799528, new_mu = 0.4829873518756746, new_sigma = 0.9911565079182338
+Iteration took 35.73 seconds
+Running loop 7
+Current values: beta = 0.9361946469799528, mu = 0.4829873518756746, sigma = 0.9911565079182338
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.57 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 1.4856
+Epoch 2/5 — Critic loss: 0.1554
+Epoch 3/5 — Critic loss: -0.3078
+Epoch 4/5 — Critic loss: -0.8842
+Epoch 5/5 — Critic loss: -1.4048
+Current loss: [1.7670852, 1.8715491, 1.805212, 1.8169396, 1.8880188, 1.8712281, 1.8270882]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 7
+0.030392569 0.645228435558771 1.6832365982755981 0.8579021336953685
+grad_beta = 5.822821352826092e-07, grad_mu = 3.1320445632268344e-06, grad_sigma = 1.873490502364434e-06
+new_beta = 0.9356123648446701, new_mu = 0.47985530731244774, new_sigma = 0.9892830174158694
+Iteration took 36.87 seconds
+Running loop 8
+Current values: beta = 0.9356123648446701, mu = 0.47985530731244774, sigma = 0.9892830174158694
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.57 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 1.7283
+Epoch 2/5 — Critic loss: 0.3795
+Epoch 3/5 — Critic loss: -0.6829
+Epoch 4/5 — Critic loss: -0.8301
+Epoch 5/5 — Critic loss: -0.6156
+Current loss: [1.7670852, 1.8715491, 1.805212, 1.8169396, 1.8880188, 1.8712281, 1.8270882, 1.8134103]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 8
+0.026061825 0.6486772148191134 2.11124471756142 1.0517790766945931
+grad_beta = 9.379136529317403e-07, grad_mu = 3.936246719834616e-06, grad_sigma = 2.5002054411692392e-06
+new_beta = 0.9346744511917384, new_mu = 0.47591906059261313, new_sigma = 0.9867828119747002
+Iteration took 36.74 seconds
+Running loop 9
+Current values: beta = 0.9346744511917384, mu = 0.47591906059261313, sigma = 0.9867828119747002
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.56 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 1.2916
+Epoch 2/5 — Critic loss: -0.2550
+Epoch 3/5 — Critic loss: -0.7347
+Epoch 4/5 — Critic loss: -0.7374
+Epoch 5/5 — Critic loss: -1.3921
+Current loss: [1.7670852, 1.8715491, 1.805212, 1.8169396, 1.8880188, 1.8712281, 1.8270882, 1.8134103, 1.8130023]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 9
+0.029624734 0.6522392801655953 2.072107923778426 1.1206042583256648
+grad_beta = 3.453013178591062e-07, grad_mu = 2.7116061728880666e-06, grad_sigma = 1.5664629588932069e-06
+new_beta = 0.9343291498738793, new_mu = 0.47320745441972506, new_sigma = 0.985216349015807
+Iteration took 36.39 seconds
+Running loop 10
+Current values: beta = 0.9343291498738793, mu = 0.47320745441972506, sigma = 0.985216349015807
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.53 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 1.2359
+Epoch 2/5 — Critic loss: -0.0321
+Epoch 3/5 — Critic loss: -0.5120
+Epoch 4/5 — Critic loss: -0.4586
+Epoch 5/5 — Critic loss: -0.9431
+Current loss: [1.7670852, 1.8715491, 1.805212, 1.8169396, 1.8880188, 1.8712281, 1.8270882, 1.8134103, 1.8130023, 1.7916756]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 10
+0.027721563 0.6544542719565909 2.2255193518296243 1.076811745094781
+grad_beta = 5.79234860282908e-07, grad_mu = 3.739125914092105e-06, grad_sigma = 2.82156738170799e-06
+new_beta = 0.9337499150135964, new_mu = 0.46946832850563297, new_sigma = 0.982394781634099
+Iteration took 36.01 seconds
+Running loop 11
+Current values: beta = 0.9337499150135964, mu = 0.46946832850563297, sigma = 0.982394781634099
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.69 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 1.0317
+Epoch 2/5 — Critic loss: -0.0099
+Epoch 3/5 — Critic loss: -0.4242
+Epoch 4/5 — Critic loss: -0.9888
+Epoch 5/5 — Critic loss: -1.1253
+Current loss: [1.7670852, 1.8715491, 1.805212, 1.8169396, 1.8880188, 1.8712281, 1.8270882, 1.8134103, 1.8130023, 1.7916756, 1.8448689]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 11
+0.027727462 0.6584708255998756 2.4694075771962876 1.154167553117972
+grad_beta = 4.864467764726907e-07, grad_mu = 8.588574363414456e-06, grad_sigma = 3.0639554361487965e-06
+new_beta = 0.9332634682371237, new_mu = 0.4608797541422185, new_sigma = 0.9793308261979502
+Iteration took 37.92 seconds
+Running loop 12
+Current values: beta = 0.9332634682371237, mu = 0.4608797541422185, sigma = 0.9793308261979502
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.56 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 0.1567
+Epoch 2/5 — Critic loss: -0.5742
+Epoch 3/5 — Critic loss: -1.0548
+Epoch 4/5 — Critic loss: -0.7285
+Epoch 5/5 — Critic loss: -0.9826
+Current loss: [1.7670852, 1.8715491, 1.805212, 1.8169396, 1.8880188, 1.8712281, 1.8270882, 1.8134103, 1.8130023, 1.7916756, 1.8448689, 1.8724018]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 12
+0.031029467 0.6651484412153783 3.0271758024875104 1.1831036279400264
+grad_beta = 9.041767433311733e-07, grad_mu = 3.455411849600139e-06, grad_sigma = 2.306168937233637e-06
+new_beta = 0.9323592914937925, new_mu = 0.45742434229261836, new_sigma = 0.9770246572607165
+Iteration took 39.12 seconds
+Running loop 13
+Current values: beta = 0.9323592914937925, mu = 0.45742434229261836, sigma = 0.9770246572607165
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.86 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 1.6671
+Epoch 2/5 — Critic loss: 0.0537
+Epoch 3/5 — Critic loss: -0.6793
+Epoch 4/5 — Critic loss: -0.7318
+Epoch 5/5 — Critic loss: -1.1361
+Current loss: [1.7670852, 1.8715491, 1.805212, 1.8169396, 1.8880188, 1.8712281, 1.8270882, 1.8134103, 1.8130023, 1.7916756, 1.8448689, 1.8724018, 1.8249488]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 13
+0.034796253 0.6689786444291973 3.4254280147203904 1.386185546575713
+grad_beta = 1.121676659174946e-06, grad_mu = 6.229034628511786e-06, grad_sigma = 3.7210737769569757e-06
+new_beta = 0.9312376148346175, new_mu = 0.4511953076641066, new_sigma = 0.9733035834837596
+Iteration took 38.31 seconds
+Running loop 14
+Current values: beta = 0.9312376148346175, mu = 0.4511953076641066, sigma = 0.9733035834837596
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.64 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 1.0257
+Epoch 2/5 — Critic loss: 0.0347
+Epoch 3/5 — Critic loss: -0.6825
+Epoch 4/5 — Critic loss: -0.5940
+Epoch 5/5 — Critic loss: -0.4460
+Current loss: [1.7670852, 1.8715491, 1.805212, 1.8169396, 1.8880188, 1.8712281, 1.8270882, 1.8134103, 1.8130023, 1.7916756, 1.8448689, 1.8724018, 1.8249488, 1.7892263]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 14
+0.028772512 0.6766597144121448 7.015002017212222 3.228884750772905
+grad_beta = 8.265315047833497e-07, grad_mu = 3.549024285434957e-06, grad_sigma = 3.3453430225046146e-07
+new_beta = 0.9304110833298341, new_mu = 0.44764628337867163, new_sigma = 0.9729690491815091
+Iteration took 38.49 seconds
+Running loop 15
+Current values: beta = 0.9304110833298341, mu = 0.44764628337867163, sigma = 0.9729690491815091
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.61 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 1.3487
+Epoch 2/5 — Critic loss: 0.3325
+Epoch 3/5 — Critic loss: -0.2964
+Epoch 4/5 — Critic loss: -1.0208
+Epoch 5/5 — Critic loss: -1.1174
+Current loss: [1.7670852, 1.8715491, 1.805212, 1.8169396, 1.8880188, 1.8712281, 1.8270882, 1.8134103, 1.8130023, 1.7916756, 1.8448689, 1.8724018, 1.8249488, 1.7892263, 1.8103449]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 15
+0.02888769 0.6791827177043258 8.17138863357968 3.862441666884722
+grad_beta = 5.762946820356765e-07, grad_mu = 6.421637465445382e-06, grad_sigma = 3.3242506690322323e-06
+new_beta = 0.9298347886477984, new_mu = 0.44122464591322624, new_sigma = 0.9696447985124769
+Iteration took 37.87 seconds
+Running loop 16
+Current values: beta = 0.9298347886477984, mu = 0.44122464591322624, sigma = 0.9696447985124769
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.63 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 0.9776
+Epoch 2/5 — Critic loss: 0.3785
+Epoch 3/5 — Critic loss: -0.3907
+Epoch 4/5 — Critic loss: -1.3687
+Epoch 5/5 — Critic loss: -1.2697
+Current loss: [1.7670852, 1.8715491, 1.805212, 1.8169396, 1.8880188, 1.8712281, 1.8270882, 1.8134103, 1.8130023, 1.7916756, 1.8448689, 1.8724018, 1.8249488, 1.7892263, 1.8103449, 1.8062136]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 16
+0.030848576 0.6872984353515628 9.2116184953154 4.43235904046949
+grad_beta = 5.053071321944515e-07, grad_mu = 5.63491837418819e-06, grad_sigma = -2.99783794823973e-07
+new_beta = 0.929329481515604, new_mu = 0.4355897275390381, new_sigma = 0.9699445823073009
+Iteration took 37.26 seconds
+Running loop 17
+Current values: beta = 0.929329481515604, mu = 0.4355897275390381, sigma = 0.9699445823073009
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 4.38 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 0.9334
+Epoch 2/5 — Critic loss: 0.0402
+Epoch 3/5 — Critic loss: -0.6372
+Epoch 4/5 — Critic loss: -0.7742
+Epoch 5/5 — Critic loss: -1.0629
+Current loss: [1.7670852, 1.8715491, 1.805212, 1.8169396, 1.8880188, 1.8712281, 1.8270882, 1.8134103, 1.8130023, 1.7916756, 1.8448689, 1.8724018, 1.8249488, 1.7892263, 1.8103449, 1.8062136, 1.7219863]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 17
+0.030852417 0.6926222132647817 8.938981586094096 4.056035619770019
+grad_beta = 8.082115860432204e-07, grad_mu = 1.3226393106526938e-05, grad_sigma = 3.853080412136766e-06
+new_beta = 0.9285212699295607, new_mu = 0.4223633344325111, new_sigma = 0.9660915018951641
+Iteration took 37.36 seconds
+Running loop 18
+Current values: beta = 0.9285212699295607, mu = 0.4223633344325111, sigma = 0.9660915018951641
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.52 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 1.1680
+Epoch 2/5 — Critic loss: 0.1031
+Epoch 3/5 — Critic loss: -0.4104
+Epoch 4/5 — Critic loss: -0.7335
+Epoch 5/5 — Critic loss: -1.0572
+Current loss: [1.7670852, 1.8715491, 1.805212, 1.8169396, 1.8880188, 1.8712281, 1.8270882, 1.8134103, 1.8130023, 1.7916756, 1.8448689, 1.8724018, 1.8249488, 1.7892263, 1.8103449, 1.8062136, 1.7219863, 1.7200328]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 18
+0.030189551 0.7122497538681001 10.0 5.313210167253195
+grad_beta = 7.770047288261836e-07, grad_mu = 9.544324906752788e-06, grad_sigma = 2.6874609474895435e-06
+new_beta = 0.9277442652007346, new_mu = 0.41281900952575834, new_sigma = 0.9634040409476746
+Iteration took 36.74 seconds
+Running loop 19
+Current values: beta = 0.9277442652007346, mu = 0.41281900952575834, sigma = 0.9634040409476746
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.61 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 0.9001
+Epoch 2/5 — Critic loss: -0.1091
+Epoch 3/5 — Critic loss: -1.1592
+Epoch 4/5 — Critic loss: -1.0555
+Epoch 5/5 — Critic loss: -1.1813
+Current loss: [1.7670852, 1.8715491, 1.805212, 1.8169396, 1.8880188, 1.8712281, 1.8270882, 1.8134103, 1.8130023, 1.7916756, 1.8448689, 1.8724018, 1.8249488, 1.7892263, 1.8103449, 1.8062136, 1.7219863, 1.7200328, 1.8343157]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 19
+0.027355004 0.7381370419678961 10.0 6.784211292976082
+grad_beta = 4.191541738435156e-07, grad_mu = 1.655071684644248e-05, grad_sigma = 8.811293852813585e-06
+new_beta = 0.9273251110268911, new_mu = 0.39626829267931585, new_sigma = 0.9545927470948611
+Iteration took 38.86 seconds
+Running loop 20
+Current values: beta = 0.9273251110268911, mu = 0.39626829267931585, sigma = 0.9545927470948611
+Step 1: Nearest neighbor search done
+/Users/denghaonan/Desktop/BobaLab/Multihome/William_attempt/GAN_attempt_4.py:168: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  csimo = pd.concat(csimo_list, ignore_index=True)
+Step 2: Pull completed, shape: (189399, 8)
+Pulled simulated outcomes in 3.50 seconds
+Step 3: dummy_dlq_and_aggregate done, shape: (189399, 24)
+Step 4: Starting GAN training
+/Users/denghaonan/opt/anaconda3/envs/multihome/lib/python3.10/site-packages/keras/src/layers/activations/leaky_relu.py:41: UserWarning: Argument `alpha` is deprecated. Use `negative_slope` instead.
+  warnings.warn(
+Epoch 1/5 — Critic loss: 1.0456
+Epoch 2/5 — Critic loss: -0.3212
+Epoch 3/5 — Critic loss: -0.8155
+Epoch 4/5 — Critic loss: -1.1231
+Epoch 5/5 — Critic loss: -1.0068
+Current loss: [1.7670852, 1.8715491, 1.805212, 1.8169396, 1.8880188, 1.8712281, 1.8270882, 1.8134103, 1.8130023, 1.7916756, 1.8448689, 1.8724018, 1.8249488, 1.7892263, 1.8103449, 1.8062136, 1.7219863, 1.7200328, 1.8343157, 1.8288152]
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+Saved checkpoint and model for loop 20
+0.03121052 0.8687265302491309 10.0 8.569792096259805
+grad_beta = 7.523836736868984e-07, grad_mu = 1.1830400057770125e-05, grad_sigma = 8.548163321643214e-06
+new_beta = 0.9265727273532042, new_mu = 0.3844378926215457, new_sigma = 0.9460445837732179
+Iteration took 38.65 seconds
+Loop finished
+Loss history: [1.7670852, 1.8715491, 1.805212, 1.8169396, 1.8880188, 1.8712281, 1.8270882, 1.8134103, 1.8130023, 1.7916756, 1.8448689, 1.8724018, 1.8249488, 1.7892263, 1.8103449, 1.8062136, 1.7219863, 1.7200328, 1.8343157, 1.8288152]
